@@ -1,0 +1,17 @@
+User-Agent: *
+Allow: /
+Disallow: /account/
+Disallow: /checkout/
+Disallow: /cart
+Disallow: /api/
+Disallow: /auth/
+
+User-Agent: Googlebot
+Allow: /
+Disallow: /account/
+Disallow: /checkout/
+Disallow: /cart
+Disallow: /api/
+
+Host: https://techshop.vn
+Sitemap: https://techshop.vn/sitemap.xml

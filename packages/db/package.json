@@ -1,0 +1,24 @@
+{
+  "name": "@techshop/db",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "generate": "cd ../../ && prisma generate",
+    "migrate:dev": "cd ../../ && prisma migrate dev",
+    "migrate:deploy": "cd ../../ && prisma migrate deploy",
+    "db:push": "cd ../../ && prisma db push",
+    "studio": "cd ../../ && prisma studio"
+  },
+  "dependencies": {
+    "@prisma/client": "^6"
+  },
+  "devDependencies": {
+    "prisma": "^6"
+  }
+}

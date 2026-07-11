@@ -1,0 +1,531 @@
+{
+  "categories": [
+    { "id": "phone", "label": "Điện thoại & Tablet", "iconName": "Smartphone", "href": "/categories/phone" },
+    { "id": "laptop", "label": "Laptop", "iconName": "Laptop", "href": "/categories/laptop" },
+    { "id": "audio", "label": "Âm thanh", "iconName": "Headphones", "href": "/categories/audio" },
+    { "id": "watch", "label": "Đồng hồ", "iconName": "Watch", "href": "/categories/watch" },
+    { "id": "accessory", "label": "Phụ kiện", "iconName": "Plug", "href": "/categories/accessory" },
+    { "id": "camera", "label": "Camera", "iconName": "Camera", "href": "/categories/camera" },
+    { "id": "pc", "label": "PC", "iconName": "Monitor", "href": "/categories/pc" },
+    { "id": "trade-in", "label": "Thu cũ đổi mới", "iconName": "Recycle", "href": "/trade-in" },
+    { "id": "promotion", "label": "Khuyến mãi", "iconName": "Flame", "href": "/promotions" },
+    { "id": "tech-news", "label": "Tin công nghệ", "iconName": "Newspaper", "href": "/news" }
+  ],
+
+  "megaMenuData": {
+    "phone": {
+      "categoryId": "phone",
+      "phoneBrands": [
+        { "id": "apple", "name": "Apple", "slug": "apple", "logo": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg", "count": 142 },
+        { "id": "samsung", "name": "Samsung", "slug": "samsung", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Samsung_Logo.svg", "count": 198 },
+        { "id": "oppo", "name": "OPPO", "slug": "oppo", "logo": "https://upload.wikimedia.org/wikipedia/commons/1/13/OPPO_logo_2024.svg", "count": 86 },
+        { "id": "xiaomi", "name": "Xiaomi", "slug": "xiaomi", "logo": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Xiaomi_logo_%282021-%29.svg", "count": 124 },
+        { "id": "honor", "name": "HONOR", "slug": "honor", "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Honor_Logo.svg", "count": 47 },
+        { "id": "tecno", "name": "TECNO", "slug": "tecno", "logo": "https://upload.wikimedia.org/wikipedia/commons/8/83/Tecno_Mobile_logo.svg", "count": 38 },
+        { "id": "sony", "name": "Sony", "slug": "sony", "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Sony_logo.svg", "count": 21 },
+        { "id": "nokia", "name": "Nokia", "slug": "nokia", "logo": "https://upload.wikimedia.org/wikipedia/commons/0/02/Nokia_wordmark.svg", "count": 18 },
+        { "id": "nothing", "name": "Nothing", "slug": "nothing", "logo": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Nothing_Logo.svg", "count": 12 },
+        { "id": "realme", "name": "realme", "slug": "realme", "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Realme_logo.svg", "count": 65 },
+        { "id": "huawei", "name": "Huawei", "slug": "huawei", "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Huawei_Standard_logo.svg", "count": 32 },
+        { "id": "infinix", "name": "Infinix", "slug": "infinix", "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Infinix_logo.svg", "count": 24 }
+      ],
+      "phoneHot": [
+        { "id": "iphone-17", "name": "iPhone 17", "slug": "iphone-17", "badge": "HOT" },
+        { "id": "iphone-17-pro", "name": "iPhone 17 Pro", "slug": "iphone-17-pro", "badge": "HOT" },
+        { "id": "galaxy-s26-ultra", "name": "Galaxy S26 Ultra", "slug": "galaxy-s26-ultra", "badge": "NEW" },
+        { "id": "galaxy-z-fold7", "name": "Galaxy Z Fold7", "slug": "galaxy-z-fold7", "badge": "NEW" },
+        { "id": "find-x9-ultra", "name": "Find X9 Ultra", "slug": "find-x9-ultra" },
+        { "id": "xiaomi-17t", "name": "Xiaomi 17T", "slug": "xiaomi-17t", "badge": "SALE" },
+        { "id": "honor-magic-8", "name": "HONOR Magic 8", "slug": "honor-magic-8" },
+        { "id": "pixel-10-pro", "name": "Pixel 10 Pro", "slug": "pixel-10-pro", "badge": "NEW" },
+        { "id": "redmi-note-15-pro", "name": "Redmi Note 15 Pro", "slug": "redmi-note-15-pro", "badge": "HOT" },
+        { "id": "vivo-x200-pro", "name": "vivo X200 Pro", "slug": "vivo-x200-pro" }
+      ],
+      "priceRanges": [
+        { "id": "u2", "label": "<2 triệu", "max": 2000000 },
+        { "id": "2-4", "label": "2 - 4 triệu", "min": 2000000, "max": 4000000 },
+        { "id": "4-7", "label": "4 - 7 triệu", "min": 4000000, "max": 7000000 },
+        { "id": "7-13", "label": "7 - 13 triệu", "min": 7000000, "max": 13000000 },
+        { "id": "13-20", "label": "13 - 20 triệu", "min": 13000000, "max": 20000000 },
+        { "id": "o20", "label": ">20 triệu", "min": 20000000 }
+      ],
+      "trending": [
+        { "id": "t1", "query": "iPhone 17 Pro Max giá", "href": "/search?q=iphone+17+pro+max", "trend": 124 },
+        { "id": "t2", "query": "Galaxy S26 Ultra", "href": "/search?q=galaxy+s26+ultra", "trend": 86 },
+        { "id": "t3", "query": "Xiaomi 17 Ultra", "href": "/search?q=xiaomi+17+ultra", "trend": 52 },
+        { "id": "t4", "query": "So sánh iPhone 17 vs Samsung", "href": "/news/iphone-17-vs-samsung", "trend": 41 },
+        { "id": "t5", "query": "Điện thoại dưới 5 triệu pin trâu", "href": "/search?q=dien+thoai+duoi+5+trieu", "trend": 32 }
+      ],
+      "tablet": {
+        "brands": [
+          { "id": "apple-t", "name": "Apple", "slug": "apple-tablet", "logo": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" },
+          { "id": "samsung-t", "name": "Samsung", "slug": "samsung-tablet", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Samsung_Logo.svg" },
+          { "id": "xiaomi-t", "name": "Xiaomi", "slug": "xiaomi-tablet", "logo": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Xiaomi_logo_%282021-%29.svg" },
+          { "id": "lenovo-t", "name": "Lenovo", "slug": "lenovo-tablet", "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Lenovo.svg" },
+          { "id": "huawei-t", "name": "Huawei", "slug": "huawei-tablet", "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Huawei_Standard_logo.svg" },
+          { "id": "honor-t", "name": "Honor", "slug": "honor-tablet", "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Honor_Logo.svg" },
+          { "id": "oppo-t", "name": "OPPO", "slug": "oppo-tablet", "logo": "https://upload.wikimedia.org/wikipedia/commons/1/13/OPPO_logo_2024.svg" }
+        ],
+        "hotProducts": [
+          { "id": "ipad-pro", "name": "iPad Pro M5", "slug": "ipad-pro-m5", "badge": "HOT" },
+          { "id": "ipad-air", "name": "iPad Air M4", "slug": "ipad-air-m4", "badge": "NEW" },
+          { "id": "galaxy-tab", "name": "Galaxy Tab S10+", "slug": "galaxy-tab-s10-plus" },
+          { "id": "legion-tab", "name": "Legion Tab", "slug": "legion-tab", "badge": "SALE" },
+          { "id": "surface-go", "name": "Surface Go 4", "slug": "surface-go-4" }
+        ]
+      }
+    },
+
+    "laptop": {
+      "categoryId": "laptop",
+      "phoneBrands": [
+        { "id": "apple-l", "name": "Apple", "slug": "apple-laptop", "logo": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg", "count": 38 },
+        { "id": "dell-l", "name": "Dell", "slug": "dell", "logo": "https://upload.wikimedia.org/wikipedia/commons/4/48/Dell_Logo.svg", "count": 64 },
+        { "id": "asus-l", "name": "ASUS", "slug": "asus", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2e/ASUS_Logo.svg", "count": 72 },
+        { "id": "lenovo-l", "name": "Lenovo", "slug": "lenovo", "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Lenovo.svg", "count": 58 },
+        { "id": "hp-l", "name": "HP", "slug": "hp", "logo": "https://upload.wikimedia.org/wikipedia/commons/a/ad/HP_logo_2012.svg", "count": 46 },
+        { "id": "msi-l", "name": "MSI", "slug": "msi", "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Msi_logo.svg", "count": 41 },
+        { "id": "acer-l", "name": "Acer", "slug": "acer", "logo": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Acer_2012.svg", "count": 33 },
+        { "id": "microsoft-l", "name": "Microsoft", "slug": "microsoft", "logo": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Microsoft_logo_%282012%29.svg", "count": 19 },
+        { "id": "razer-l", "name": "Razer", "slug": "razer", "logo": "https://upload.wikimedia.org/wikipedia/commons/4/40/Razer_snake_logo.svg", "count": 12 },
+        { "id": "lg-l", "name": "LG Gram", "slug": "lg-gram", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/20/LG_logo_%282015%29.svg", "count": 8 }
+      ],
+      "phoneHot": [
+        { "id": "macbook-pro-m5", "name": "MacBook Pro M5", "slug": "macbook-pro-m5", "badge": "HOT" },
+        { "id": "macbook-air-m4", "name": "MacBook Air M4", "slug": "macbook-air-m4", "badge": "HOT" },
+        { "id": "dell-xps-15", "name": "Dell XPS 15", "slug": "dell-xps-15", "badge": "NEW" },
+        { "id": "asus-rog-strix", "name": "ASUS ROG Strix G16", "slug": "asus-rog-strix-g16", "badge": "NEW" },
+        { "id": "lenovo-legion", "name": "Lenovo Legion Pro 7", "slug": "lenovo-legion-pro-7" },
+        { "id": "msi-titan-18", "name": "MSI Titan 18 HX", "slug": "msi-titan-18-hx", "badge": "SALE" },
+        { "id": "surface-laptop-7", "name": "Surface Laptop 7", "slug": "surface-laptop-7" },
+        { "id": "hp-omen-16", "name": "HP Omen 16", "slug": "hp-omen-16" }
+      ],
+      "priceRanges": [
+        { "id": "lu10", "label": "<10 triệu", "max": 10000000 },
+        { "id": "l10-20", "label": "10 - 20 triệu", "min": 10000000, "max": 20000000 },
+        { "id": "l20-35", "label": "20 - 35 triệu", "min": 20000000, "max": 35000000 },
+        { "id": "l35-60", "label": "35 - 60 triệu", "min": 35000000, "max": 60000000 },
+        { "id": "l60-100", "label": "60 - 100 triệu", "min": 60000000, "max": 100000000 },
+        { "id": "lo100", "label": ">100 triệu", "min": 100000000 }
+      ],
+      "trending": [
+        { "id": "lt1", "query": "MacBook Pro M5 ra mắt", "href": "/news/macbook-pro-m5", "trend": 88 },
+        { "id": "lt2", "query": "Laptop gaming dưới 30 triệu", "href": "/search?q=laptop+gaming+duoi+30+trieu", "trend": 65 },
+        { "id": "lt3", "query": "So sánh Dell XPS vs MacBook", "href": "/news/dell-xps-vs-macbook", "trend": 42 }
+      ],
+      "tablet": {
+        "brands": [],
+        "hotProducts": []
+      },
+      "laptop": {
+        "brands": [
+          { "id": "asus-rog", "name": "ROG", "slug": "asus-rog", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2e/ASUS_Logo.svg" },
+          { "id": "msi-gaming", "name": "MSI Gaming", "slug": "msi-gaming", "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Msi_logo.svg" },
+          { "id": "lenovo-loq", "name": "Lenovo LOQ", "slug": "lenovo-loq", "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Lenovo.svg" },
+          { "id": "acer-predator", "name": "Acer Predator", "slug": "acer-predator", "logo": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Acer_2012.svg" }
+        ],
+        "hotProducts": [
+          { "id": "rog-strix-g18", "name": "ROG Strix G18", "slug": "rog-strix-g18", "badge": "HOT" },
+          { "id": "msi-raider-ge78", "name": "MSI Raider GE78", "slug": "msi-raider-ge78" },
+          { "id": "lenovo-legion-y9000p", "name": "Legion Y9000P", "slug": "legion-y9000p" }
+        ]
+      }
+    },
+
+    "audio": {
+      "categoryId": "audio",
+      "phoneBrands": [
+        { "id": "apple-a", "name": "Apple", "slug": "apple-audio", "logo": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg", "count": 52 },
+        { "id": "sony-a", "name": "Sony", "slug": "sony-audio", "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Sony_logo.svg", "count": 78 },
+        { "id": "jbl-a", "name": "JBL", "slug": "jbl", "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3f/JBL_logo.svg", "count": 95 },
+        { "id": "samsung-a", "name": "Samsung", "slug": "samsung-audio", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Samsung_Logo.svg", "count": 43 },
+        { "id": "marshall-a", "name": "Marshall", "slug": "marshall", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/26/Marshall_Amplification_logo.svg", "count": 28 },
+        { "id": "bose-a", "name": "Bose", "slug": "bose", "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Bose_logo.svg", "count": 36 },
+        { "id": "xiaomi-a", "name": "Xiaomi", "slug": "xiaomi-audio", "logo": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Xiaomi_logo_%282021-%29.svg", "count": 61 },
+        { "id": "senheiser-a", "name": "Sennheiser", "slug": "sennheiser", "logo": "https://upload.wikimedia.org/wikipedia/commons/3/37/Sennheiser_logo.svg", "count": 24 }
+      ],
+      "phoneHot": [
+        { "id": "airpods-pro-3", "name": "AirPods Pro 3", "slug": "airpods-pro-3", "badge": "HOT" },
+        { "id": "airpods-4", "name": "AirPods 4", "slug": "airpods-4", "badge": "HOT" },
+        { "id": "wf-1000xm6", "name": "Sony WF-1000XM6", "slug": "wf-1000xm6", "badge": "NEW" },
+        { "id": "galaxy-buds3-pro", "name": "Galaxy Buds3 Pro", "slug": "galaxy-buds3-pro", "badge": "NEW" },
+        { "id": "powerbeats-pro-2", "name": "PowerBeats Pro 2", "slug": "powerbeats-pro-2" },
+        { "id": "marshall-major-4", "name": "Marshall Major IV", "slug": "marshall-major-4", "badge": "SALE" },
+        { "id": "jbl-tour-pro-3", "name": "JBL Tour Pro 3", "slug": "jbl-tour-pro-3" },
+        { "id": "xm5", "name": "Sony WH-1000XM5", "slug": "sony-wh-1000xm5" }
+      ],
+      "priceRanges": [
+        { "id": "au1", "label": "<500K", "max": 500000 },
+        { "id": "au2", "label": "500K - 2 triệu", "min": 500000, "max": 2000000 },
+        { "id": "au3", "label": "2 - 5 triệu", "min": 2000000, "max": 5000000 },
+        { "id": "au4", "label": "5 - 10 triệu", "min": 5000000, "max": 10000000 },
+        { "id": "au5", "label": ">10 triệu", "min": 10000000 }
+      ],
+      "trending": [
+        { "id": "at1", "query": "Tai nghe chống ồn tốt nhất 2026", "href": "/search?q=tai+nghe+chong+on", "trend": 112 },
+        { "id": "at2", "query": "AirPods Pro 3 review", "href": "/news/airpods-pro-3", "trend": 89 },
+        { "id": "at3", "query": "Tai nghe gaming không dây", "href": "/search?q=tai+nghe+gaming", "trend": 67 },
+        { "id": "at4", "query": "Loa bluetooth mini", "href": "/search?q=loa+bluetooth+mini", "trend": 43 }
+      ],
+      "tablet": {
+        "brands": [
+          { "id": "jbl-speaker", "name": "JBL", "slug": "jbl-speaker", "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3f/JBL_logo.svg" },
+          { "id": "marshall-speaker", "name": "Marshall", "slug": "marshall-speaker", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/26/Marshall_Amplification_logo.svg" },
+          { "id": "sony-speaker", "name": "Sony", "slug": "sony-speaker", "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Sony_logo.svg" },
+          { "id": "bose-speaker", "name": "Bose", "slug": "bose-speaker", "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Bose_logo.svg" }
+        ],
+        "hotProducts": [
+          { "id": "jbl-charge-6", "name": "JBL Charge 6", "slug": "jbl-charge-6", "badge": "HOT" },
+          { "id": "marshall-acton-3", "name": "Marshall Acton III", "slug": "marshall-acton-3", "badge": "NEW" },
+          { "id": "sony-xb43", "name": "Sony SRS-XB43", "slug": "sony-srs-xb43" },
+          { "id": "jbl-flip-7", "name": "JBL Flip 7", "slug": "jbl-flip-7" }
+        ]
+      }
+    },
+
+    "watch": {
+      "categoryId": "watch",
+      "phoneBrands": [
+        { "id": "apple-w", "name": "Apple", "slug": "apple-watch", "logo": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg", "count": 38 },
+        { "id": "samsung-w", "name": "Samsung", "slug": "samsung-watch", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Samsung_Logo.svg", "count": 42 },
+        { "id": "garmin-w", "name": "Garmin", "slug": "garmin", "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Garmin_logo.svg", "count": 56 },
+        { "id": "huawei-w", "name": "Huawei", "slug": "huawei-watch", "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Huawei_Standard_logo.svg", "count": 31 },
+        { "id": "xiaomi-w", "name": "Xiaomi", "slug": "xiaomi-watch", "logo": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Xiaomi_logo_%282021-%29.svg", "count": 48 },
+        { "id": "oppo-w", "name": "OPPO", "slug": "oppo-watch", "logo": "https://upload.wikimedia.org/wikipedia/commons/1/13/OPPO_logo_2024.svg", "count": 22 },
+        { "id": "fitbit-w", "name": "Fitbit", "slug": "fitbit", "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Fitbit_logo.svg", "count": 18 },
+        { "id": "amazfit-w", "name": "Amazfit", "slug": "amazfit", "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Amazfit_logo.svg", "count": 35 }
+      ],
+      "phoneHot": [
+        { "id": "apple-watch-ultra-3", "name": "Apple Watch Ultra 3", "slug": "apple-watch-ultra-3", "badge": "HOT" },
+        { "id": "apple-watch-s11", "name": "Apple Watch Series 11", "slug": "apple-watch-s11", "badge": "NEW" },
+        { "id": "galaxy-watch-8", "name": "Galaxy Watch 8", "slug": "galaxy-watch-8", "badge": "NEW" },
+        { "id": "garmin-fenix-8", "name": "Garmin Fenix 8", "slug": "garmin-fenix-8", "badge": "HOT" },
+        { "id": "huawei-watch-gt-5", "name": "Huawei Watch GT 5", "slug": "huawei-watch-gt-5" },
+        { "id": "xiaomi-watch-2-pro", "name": "Xiaomi Watch 2 Pro", "slug": "xiaomi-watch-2-pro", "badge": "SALE" },
+        { "id": "oppo-watch-5", "name": "OPPO Watch 5", "slug": "oppo-watch-5" },
+        { "id": "amazfit-balance", "name": "Amazfit Balance", "slug": "amazfit-balance" }
+      ],
+      "priceRanges": [
+        { "id": "w1", "label": "<2 triệu", "max": 2000000 },
+        { "id": "w2", "label": "2 - 5 triệu", "min": 2000000, "max": 5000000 },
+        { "id": "w3", "label": "5 - 10 triệu", "min": 5000000, "max": 10000000 },
+        { "id": "w4", "label": "10 - 20 triệu", "min": 10000000, "max": 20000000 },
+        { "id": "w5", "label": ">20 triệu", "min": 20000000 }
+      ],
+      "trending": [
+        { "id": "wt1", "query": "Apple Watch Ultra 3 review", "href": "/news/apple-watch-ultra-3", "trend": 134 },
+        { "id": "wt2", "query": "Đồng hồ thông minh theo dõi sức khỏe", "href": "/search?q=dong+ho+thong+minh", "trend": 78 },
+        { "id": "wt3", "query": "Garmin vs Apple Watch", "href": "/news/garmin-vs-apple-watch", "trend": 56 },
+        { "id": "wt4", "query": "Đồng hồ chạy bộ tốt nhất", "href": "/search?q=dong+ho+chay+bo", "trend": 45 }
+      ],
+      "tablet": {
+        "brands": [
+          { "id": "garmin-run", "name": "Garmin", "slug": "garmin-run", "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Garmin_logo.svg" },
+          { "id": "coros-run", "name": "COROS", "slug": "coros", "logo": "https://upload.wikimedia.org/wikipedia/commons/6/6a/COROS_logo.svg" },
+          { "id": "suunto-run", "name": "Suunto", "slug": "suunto", "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Suunto_logo.svg" },
+          { "id": "polar-run", "name": "Polar", "slug": "polar", "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Polar_logo.svg" }
+        ],
+        "hotProducts": [
+          { "id": "garmin-forerunner-965", "name": "Garmin Forerunner 965", "slug": "garmin-forerunner-965", "badge": "HOT" },
+          { "id": "coros-vertix-3", "name": "COROS Vertix 3", "slug": "coros-vertix-3", "badge": "NEW" },
+          { "id": "garmin-epix-pro", "name": "Garmin Epix Pro", "slug": "garmin-epix-pro" },
+          { "id": "suunto-race", "name": "Suunto Race", "slug": "suunto-race" }
+        ]
+      }
+    },
+
+    "accessory": {
+      "categoryId": "accessory",
+      "phoneBrands": [
+        { "id": "apple-acc", "name": "Apple", "slug": "apple-acc", "logo": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg", "count": 84 },
+        { "id": "samsung-acc", "name": "Samsung", "slug": "samsung-acc", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Samsung_Logo.svg", "count": 67 },
+        { "id": "anker-acc", "name": "Anker", "slug": "anker", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Anker_logo.svg", "count": 112 },
+        { "id": "baseus-acc", "name": "Baseus", "slug": "baseus", "logo": "https://upload.wikimedia.org/wikipedia/commons/0/03/Baseus_logo.svg", "count": 89 },
+        { "id": "belkin-acc", "name": "Belkin", "slug": "belkin", "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Belkin_logo.svg", "count": 43 },
+        { "id": "mophie-acc", "name": "Mophie", "slug": "mophie", "logo": "https://upload.wikimedia.org/wikipedia/commons/0/04/Mophie_logo.svg", "count": 31 },
+        { "id": "spigen-acc", "name": "Spigen", "slug": "spigen", "logo": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Spigen_logo.svg", "count": 76 },
+        { "id": "xiaomi-acc", "name": "Xiaomi", "slug": "xiaomi-acc", "logo": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Xiaomi_logo_%282021-%29.svg", "count": 58 }
+      ],
+      "phoneHot": [
+        { "id": "cable-usbc-240w", "name": "Cáp USB-C 240W", "slug": "cap-usbc-240w", "badge": "HOT" },
+        { "id": "sac-pin-20000mah", "name": "Sạc dự phòng 20000mAh", "slug": "sac-du-phong-20000", "badge": "HOT" },
+        { "id": "sac-nhanh-100w", "name": "Sạc nhanh 100W GaN", "slug": "sac-nhanh-100w", "badge": "NEW" },
+        { "id": "op-lung-iphone-17", "name": "Ốp lưng iPhone 17 Pro", "slug": "op-lung-iphone-17-pro", "badge": "NEW" },
+        { "id": "kinh-cuong-luc-iphone", "name": "Kính cường lực iPhone", "slug": "kinh-cuong-luc-iphone" },
+        { "id": "airtags", "name": "AirTag", "slug": "airtag", "badge": "SALE" },
+        { "id": "pod-tay-ca", "name": "Gậy chụp ảnh tay", "slug": "gay-chup-anh" },
+        { "id": "tai-nghe-chup-tai", "name": "Tai nghe chụp tai Gaming", "slug": "tai-nghe-chup-tai" }
+      ],
+      "priceRanges": [
+        { "id": "acc1", "label": "<100K", "max": 100000 },
+        { "id": "acc2", "label": "100K - 500K", "min": 100000, "max": 500000 },
+        { "id": "acc3", "label": "500K - 1 triệu", "min": 500000, "max": 1000000 },
+        { "id": "acc4", "label": "1 - 3 triệu", "min": 1000000, "max": 3000000 },
+        { "id": "acc5", "label": ">3 triệu", "min": 3000000 }
+      ],
+      "trending": [
+        { "id": "act1", "query": "Sạc nhanh iPhone 17", "href": "/search?q=sac+nhanh+iphone+17", "trend": 145 },
+        { "id": "act2", "query": "Ốp lưng iPhone 17 Pro Max", "href": "/search?q=op+lung+iphone+17", "trend": 98 },
+        { "id": "act3", "query": "Tai nghe không dây giá rẻ", "href": "/search?q=tai+nghe+khong+day", "trend": 72 },
+        { "id": "act4", "query": "Sạc dự phòng 20000mAh", "href": "/search?q=sac+du+phong+20000", "trend": 61 },
+        { "id": "act5", "query": "Cáp sạc USB-C", "href": "/search?q=cap+sac+usbc", "trend": 44 }
+      ],
+      "tablet": {
+        "brands": [
+          { "id": "apple-pencil", "name": "Apple", "slug": "apple-pencil", "logo": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" },
+          { "id": "samsung-tab-acc", "name": "Samsung", "slug": "samsung-tab-acc", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Samsung_Logo.svg" },
+          { "id": "baseus-tab-acc", "name": "Baseus", "slug": "baseus-tab-acc", "logo": "https://upload.wikimedia.org/wikipedia/commons/0/03/Baseus_logo.svg" },
+          { "id": "spigen-tab-acc", "name": "Spigen", "slug": "spigen-tab-acc", "logo": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Spigen_logo.svg" }
+        ],
+        "hotProducts": [
+          { "id": "apple-pencil-pro", "name": "Apple Pencil Pro", "slug": "apple-pencil-pro", "badge": "HOT" },
+          { "id": "samsung-s-pen", "name": "Samsung S Pen", "slug": "samsung-s-pen", "badge": "NEW" },
+          { "id": "keyboard-tab", "name": "Bàn phím tablet", "slug": "ban-phim-tablet" },
+          { "id": "sac-tab-45w", "name": "Sạc tablet 45W", "slug": "sac-tablet-45w" }
+        ]
+      }
+    },
+
+    "camera": {
+      "categoryId": "camera",
+      "phoneBrands": [
+        { "id": "sony-cam", "name": "Sony", "slug": "sony-camera", "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Sony_logo.svg", "count": 67 },
+        { "id": "canon-cam", "name": "Canon", "slug": "canon", "logo": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Canon_wordmark.svg", "count": 82 },
+        { "id": "fujifilm-cam", "name": "Fujifilm", "slug": "fujifilm", "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Fujifilm_logo.svg", "count": 48 },
+        { "id": "gopro-cam", "name": "GoPro", "slug": "gopro", "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4f/GoPro_logo.svg", "count": 35 },
+        { "id": "nikon-cam", "name": "Nikon", "slug": "nikon", "logo": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Nikon_Logo.svg", "count": 51 },
+        { "id": "dji-cam", "name": "DJI", "slug": "dji", "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/DJI_logo.svg", "count": 29 },
+        { "id": "instax-cam", "name": "Fujifilm Instax", "slug": "instax", "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Fujifilm_logo.svg", "count": 22 },
+        { "id": "panasonic-cam", "name": "Panasonic", "slug": "panasonic", "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Panasonic_logo.svg", "count": 38 }
+      ],
+      "phoneHot": [
+        { "id": "sony-a7rv", "name": "Sony A7R V", "slug": "sony-a7r-v", "badge": "HOT" },
+        { "id": "canon-r5ii", "name": "Canon EOS R5 II", "slug": "canon-eos-r5-ii", "badge": "HOT" },
+        { "id": "fuji-x100vi", "name": "Fujifilm X100VI", "slug": "fuji-x100vi", "badge": "NEW" },
+        { "id": "gopro-hero-13", "name": "GoPro Hero 13 Black", "slug": "gopro-hero-13", "badge": "NEW" },
+        { "id": "sony-zv-e1", "name": "Sony ZV-E1", "slug": "sony-zv-e1" },
+        { "id": "dji-pocket-3", "name": "DJI Pocket 3", "slug": "dji-pocket-3", "badge": "HOT" },
+        { "id": "canon-r100", "name": "Canon EOS R100", "slug": "canon-eos-r100", "badge": "SALE" },
+        { "id": "instax-mini-99", "name": "Instax Mini 99", "slug": "instax-mini-99" }
+      ],
+      "priceRanges": [
+        { "id": "cam1", "label": "<5 triệu", "max": 5000000 },
+        { "id": "cam2", "label": "5 - 15 triệu", "min": 5000000, "max": 15000000 },
+        { "id": "cam3", "label": "15 - 30 triệu", "min": 15000000, "max": 30000000 },
+        { "id": "cam4", "label": "30 - 60 triệu", "min": 30000000, "max": 60000000 },
+        { "id": "cam5", "label": ">60 triệu", "min": 60000000 }
+      ],
+      "trending": [
+        { "id": "ct1", "query": "Máy ảnh mirrorless tốt nhất 2026", "href": "/search?q=may+anh+mirrorless", "trend": 118 },
+        { "id": "ct2", "query": "Fujifilm X100VI review", "href": "/news/fuji-x100vi", "trend": 92 },
+        { "id": "ct3", "query": "GoPro Hero 13 vs Action 5 Pro", "href": "/news/gopro-hero-13-vs-action-5", "trend": 74 },
+        { "id": "ct4", "query": "Vlog camera dưới 20 triệu", "href": "/search?q=vlog+camera", "trend": 58 }
+      ],
+      "tablet": {
+        "brands": [
+          { "id": "gopro-acc", "name": "GoPro", "slug": "gopro-acc", "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4f/GoPro_logo.svg" },
+          { "id": "dji-acc", "name": "DJI", "slug": "dji-acc", "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/DJI_logo.svg" },
+          { "id": "sony-cam-acc", "name": "Sony", "slug": "sony-cam-acc", "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Sony_logo.svg" },
+          { "id": "insta360-acc", "name": "Insta360", "slug": "insta360", "logo": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Insta360_logo.svg" }
+        ],
+        "hotProducts": [
+          { "id": "dji-osmo-mobile-7", "name": "DJI Osmo Mobile 7", "slug": "dji-osmo-mobile-7", "badge": "HOT" },
+          { "id": "insta360-x4", "name": "Insta360 X4", "slug": "insta360-x4", "badge": "NEW" },
+          { "id": "gopro-volta", "name": "GoPro Volta", "slug": "gopro-volta" },
+          { "id": "sony-gimbal", "name": "Sony GP-VPT2BT", "slug": "sony-gp-vpt2bt" }
+        ]
+      }
+    },
+
+    "pc": {
+      "categoryId": "pc",
+      "phoneBrands": [
+        { "id": "intel-pc", "name": "Intel", "slug": "intel", "logo": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Intel_logo_%282020%2C_light_blue%29.svg", "count": 45 },
+        { "id": "amd-pc", "name": "AMD", "slug": "amd", "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a4/AMD_Logo.svg", "count": 52 },
+        { "id": "nvidia-pc", "name": "NVIDIA", "slug": "nvidia", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/21/Nvidia_logo.svg", "count": 38 },
+        { "id": "asus-pc", "name": "ASUS", "slug": "asus-pc", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2e/ASUS_Logo.svg", "count": 67 },
+        { "id": "msi-pc", "name": "MSI", "slug": "msi-pc", "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Msi_logo.svg", "count": 49 },
+        { "id": "gigabyte-pc", "name": "Gigabyte", "slug": "gigabyte", "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Gigabyte_Technology_logo.svg", "count": 41 },
+        { "id": "kingston-pc", "name": "Kingston", "slug": "kingston", "logo": "https://upload.wikimedia.org/wikipedia/commons/7/71/Kingston_Technology_logo.svg", "count": 88 },
+        { "id": "samsung-pc", "name": "Samsung", "slug": "samsung-pc", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Samsung_Logo.svg", "count": 33 }
+      ],
+      "phoneHot": [
+        { "id": "rtx-5090", "name": "NVIDIA RTX 5090", "slug": "rtx-5090", "badge": "HOT" },
+        { "id": "ryzen-9900x", "name": "AMD Ryzen 9 9900X", "slug": "ryzen-9-9900x", "badge": "NEW" },
+        { "id": "core-ultra-9-285k", "name": "Intel Core Ultra 9 285K", "slug": "core-ultra-9-285k", "badge": "NEW" },
+        { "id": "rtx-5080", "name": "NVIDIA RTX 5080", "slug": "rtx-5080", "badge": "HOT" },
+        { "id": "rtx-5070-ti", "name": "NVIDIA RTX 5070 Ti", "slug": "rtx-5070-ti" },
+        { "id": "b650-motherboard", "name": "Bo mạch chủ B650", "slug": "main-b650", "badge": "SALE" },
+        { "id": "ddr5-64gb", "name": "RAM DDR5 64GB", "slug": "ram-ddr5-64gb" },
+        { "id": "ssd-nvme-4tb", "name": "SSD NVMe 4TB", "slug": "ssd-nvme-4tb" }
+      ],
+      "priceRanges": [
+        { "id": "pc1", "label": "<5 triệu", "max": 5000000 },
+        { "id": "pc2", "label": "5 - 15 triệu", "min": 5000000, "max": 15000000 },
+        { "id": "pc3", "label": "15 - 30 triệu", "min": 15000000, "max": 30000000 },
+        { "id": "pc4", "label": "30 - 60 triệu", "min": 30000000, "max": 60000000 },
+        { "id": "pc5", "label": ">60 triệu", "min": 60000000 }
+      ],
+      "trending": [
+        { "id": "pt1", "query": "RTX 5090 giá bao nhiêu", "href": "/news/rtx-5090", "trend": 198 },
+        { "id": "pt2", "query": "Build PC gaming 2026", "href": "/search?q=build+pc+gaming+2026", "trend": 134 },
+        { "id": "pt3", "query": "AMD vs Intel 2026", "href": "/news/amd-vs-intel-2026", "trend": 87 },
+        { "id": "pt4", "query": "RTX 5080 vs RTX 4090", "href": "/news/rtx-5080-vs-4090", "trend": 65 }
+      ],
+      "tablet": {
+        "brands": [
+          { "id": "lg-monitor", "name": "LG", "slug": "lg-monitor", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/20/LG_logo_%282015%29.svg" },
+          { "id": "samsung-monitor", "name": "Samsung", "slug": "samsung-monitor", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Samsung_Logo.svg" },
+          { "id": "dell-monitor", "name": "Dell", "slug": "dell-monitor", "logo": "https://upload.wikimedia.org/wikipedia/commons/4/48/Dell_Logo.svg" },
+          { "id": "asus-monitor", "name": "ASUS", "slug": "asus-monitor", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2e/ASUS_Logo.svg" }
+        ],
+        "hotProducts": [
+          { "id": "lg-27gp950", "name": "LG 27GP950-B 4K 144Hz", "slug": "lg-27gp950", "badge": "HOT" },
+          { "id": "samsung-odyssey-g8", "name": "Samsung Odyssey G8", "slug": "samsung-odyssey-g8", "badge": "NEW" },
+          { "id": "dell-u3223qe", "name": "Dell U3223QE 4K USB-C", "slug": "dell-u3223qe" },
+          { "id": "asus-proart-329", "name": "ASUS ProArt PA329CV", "slug": "asus-proart-pa329" }
+        ]
+      }
+    },
+
+    "trade-in": {
+      "categoryId": "trade-in",
+      "phoneBrands": [
+        { "id": "apple-ti", "name": "Apple", "slug": "apple-ti", "logo": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" },
+        { "id": "samsung-ti", "name": "Samsung", "slug": "samsung-ti", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Samsung_Logo.svg" },
+        { "id": "oppo-ti", "name": "OPPO", "slug": "oppo-ti", "logo": "https://upload.wikimedia.org/wikipedia/commons/1/13/OPPO_logo_2024.svg" },
+        { "id": "xiaomi-ti", "name": "Xiaomi", "slug": "xiaomi-ti", "logo": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Xiaomi_logo_%282021-%29.svg" },
+        { "id": "vivo-ti", "name": "Vivo", "slug": "vivo-ti", "logo": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Vivo_logo.svg" },
+        { "id": "nokia-ti", "name": "Nokia", "slug": "nokia-ti", "logo": "https://upload.wikimedia.org/wikipedia/commons/0/02/Nokia_wordmark.svg" }
+      ],
+      "phoneHot": [
+        { "id": "iphone-trade-17", "name": "iPhone 17 Pro Max — Thu đến 22 triệu", "slug": "trade-in/iphone-17", "badge": "HOT" },
+        { "id": "iphone-trade-16", "name": "iPhone 16 Pro — Thu đến 18 triệu", "slug": "trade-in/iphone-16", "badge": "HOT" },
+        { "id": "s24-trade", "name": "Galaxy S24 Ultra — Thu đến 16 triệu", "slug": "trade-in/s24-ultra", "badge": "NEW" },
+        { "id": "iphone-trade-15", "name": "iPhone 15 — Thu đến 13 triệu", "slug": "trade-in/iphone-15" },
+        { "id": "macbook-trade", "name": "MacBook cũ — Thu đến 30 triệu", "slug": "trade-in/macbook", "badge": "HOT" },
+        { "id": "ipad-trade", "name": "iPad cũ — Thu đến 10 triệu", "slug": "trade-in/ipad" },
+        { "id": "apple-watch-trade", "name": "Apple Watch — Thu đến 6 triệu", "slug": "trade-in/apple-watch" },
+        { "id": "galaxy-watch-trade", "name": "Galaxy Watch — Thu đến 4 triệu", "slug": "trade-in/galaxy-watch" }
+      ],
+      "priceRanges": [
+        { "id": "ti1", "label": "Thu 1-5 triệu", "min": 1000000, "max": 5000000 },
+        { "id": "ti2", "label": "Thu 5-10 triệu", "min": 5000000, "max": 10000000 },
+        { "id": "ti3", "label": "Thu 10-20 triệu", "min": 10000000, "max": 20000000 },
+        { "id": "ti4", "label": "Thu >20 triệu", "min": 20000000 }
+      ],
+      "trending": [
+        { "id": "tti1", "query": "Thu cũ đổi mới iPhone 17", "href": "/trade-in/iphone-17", "trend": 245 },
+        { "id": "tti2", "query": "Thu cũ MacBook giá cao nhất", "href": "/trade-in/macbook", "trend": 132 },
+        { "id": "tti3", "query": "Thu cũ Samsung Galaxy", "href": "/trade-in/samsung", "trend": 98 },
+        { "id": "tti4", "query": "Thu cũ iPad Pro", "href": "/trade-in/ipad-pro", "trend": 67 }
+      ],
+      "tablet": {
+        "brands": [
+          { "id": "apple-ti-acc", "name": "Apple", "slug": "apple-ti-acc", "logo": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" },
+          { "id": "samsung-ti-acc", "name": "Samsung", "slug": "samsung-ti-acc", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Samsung_Logo.svg" },
+          { "id": "sony-ti-acc", "name": "Sony", "slug": "sony-ti-acc", "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Sony_logo.svg" },
+          { "id": "dell-ti-acc", "name": "Dell", "slug": "dell-ti-acc", "logo": "https://upload.wikimedia.org/wikipedia/commons/4/48/Dell_Logo.svg" }
+        ],
+        "hotProducts": [
+          { "id": "macbook-pro-trade", "name": "MacBook Pro — Thu cao nhất", "slug": "trade-in/macbook-pro", "badge": "HOT" },
+          { "id": "ipad-pro-trade", "name": "iPad Pro M4 — Thu đến 18 triệu", "slug": "trade-in/ipad-pro-m4", "badge": "NEW" },
+          { "id": "surface-trade", "name": "Surface Pro — Thu đến 8 triệu", "slug": "trade-in/surface-pro" },
+          { "id": "galaxy-tab-trade", "name": "Galaxy Tab S — Thu đến 7 triệu", "slug": "trade-in/galaxy-tab" }
+        ]
+      }
+    },
+
+    "promotion": {
+      "categoryId": "promotion",
+      "phoneBrands": [
+        { "id": "flash-sale", "name": "Flash Sale", "slug": "flash-sale", "logo": "https://upload.wikimedia.org/wikipedia/commons/3/34/Emoji_u26a1.svg" },
+        { "id": "tra-gop", "name": "Trả góp 0%", "slug": "tra-gop", "logo": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Credit_card.svg" },
+        { "id": "giam-gia", "name": "Giảm đến 40%", "slug": "giam-gia", "logo": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Retail_store_icon.svg" },
+        { "id": "qua-tang", "name": "Quà tặng kèm", "slug": "qua-tang", "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Gift_icon.svg" },
+        { "id": "bao-hanh", "name": "Bảo hành 2 năm", "slug": "bao-hanh", "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Shield_icon.svg" },
+        { "id": "free-ship", "name": "Freeship toàn quốc", "slug": "free-ship", "logo": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Truck_icon.svg" }
+      ],
+      "phoneHot": [
+        { "id": "promo-iphone-17", "name": "iPhone 17 Series — Giảm 3 triệu", "slug": "/promotions/iphone-17", "badge": "HOT" },
+        { "id": "promo-macbook", "name": "MacBook M5 — Giảm 5 triệu + quà 2 triệu", "slug": "/promotions/macbook-m5", "badge": "HOT" },
+        { "id": "promo-airpods", "name": "AirPods Pro 3 — Giảm 1.5 triệu", "slug": "/promotions/airpods-pro-3", "badge": "SALE" },
+        { "id": "promo-samsung", "name": "Samsung Galaxy — Giảm đến 40%", "slug": "/promotions/samsung-galaxy", "badge": "NEW" },
+        { "id": "promo-tablet", "name": "iPad — Trả góp 0% 12 tháng", "slug": "/promotions/ipad-tra-gop", "badge": "NEW" },
+        { "id": "promo-watch", "name": "Apple Watch — Giảm 2 triệu", "slug": "/promotions/apple-watch", "badge": "SALE" },
+        { "id": "promo-pc", "name": "PC Gaming — Giảm đến 25%", "slug": "/promotions/pc-gaming" },
+        { "id": "promo-camera", "name": "Camera Sony — Giảm 5 triệu", "slug": "/promotions/sony-camera" }
+      ],
+      "priceRanges": [
+        { "id": "pr1", "label": "Giảm <500K", "max": 500000 },
+        { "id": "pr2", "label": "Giảm 500K - 2 triệu", "min": 500000, "max": 2000000 },
+        { "id": "pr3", "label": "Giảm 2 - 5 triệu", "min": 2000000, "max": 5000000 },
+        { "id": "pr4", "label": "Giảm >5 triệu", "min": 5000000 }
+      ],
+      "trending": [
+        { "id": "prt1", "query": "Flash sale cuối tuần", "href": "/promotions/flash-sale", "trend": 312 },
+        { "id": "prt2", "query": "iPhone 17 giảm giá", "href": "/promotions/iphone-17", "trend": 267 },
+        { "id": "prt3", "query": "Trả góp 0% điện thoại", "href": "/promotions/tra-gop-0", "trend": 189 },
+        { "id": "prt4", "query": "Khuyến mãi MacBook", "href": "/promotions/macbook", "trend": 143 }
+      ],
+      "tablet": {
+        "brands": [
+          { "id": "apple-promo", "name": "Apple", "slug": "apple-promo", "logo": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" },
+          { "id": "samsung-promo", "name": "Samsung", "slug": "samsung-promo", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Samsung_Logo.svg" },
+          { "id": "sony-promo", "name": "Sony", "slug": "sony-promo", "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Sony_logo.svg" },
+          { "id": "dell-promo", "name": "Dell", "slug": "dell-promo", "logo": "https://upload.wikimedia.org/wikipedia/commons/4/48/Dell_Logo.svg" }
+        ],
+        "hotProducts": [
+          { "id": "ipad-promo", "name": "iPad Air M4 — Giảm 3 triệu", "slug": "/promotions/ipad-air-m4", "badge": "HOT" },
+          { "id": "surface-promo", "name": "Surface Pro — Trả góp 0%", "slug": "/promotions/surface-pro", "badge": "NEW" },
+          { "id": "galaxy-tab-promo", "name": "Galaxy Tab S — Giảm 4 triệu", "slug": "/promotions/galaxy-tab-s" },
+          { "id": "xiaomi-pad-promo", "name": "Xiaomi Pad 7 — Giảm 1 triệu", "slug": "/promotions/xiaomi-pad-7" }
+        ]
+      }
+    },
+
+    "tech-news": {
+      "categoryId": "tech-news",
+      "phoneBrands": [
+        { "id": "apple-news", "name": "Apple", "slug": "news/apple", "logo": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" },
+        { "id": "samsung-news", "name": "Samsung", "slug": "news/samsung", "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Samsung_Logo.svg" },
+        { "id": "ai-news", "name": "AI / Trí tuệ nhân tạo", "slug": "news/ai", "logo": "https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" },
+        { "id": "chip-news", "name": "Chip / Vi xử lý", "slug": "news/chip", "logo": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Intel_logo_%282020%2C_light_blue%29.svg" },
+        { "id": "ev-news", "name": "Xe điện / EV", "slug": "news/ev", "logo": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Tesla_logo.svg" },
+        { "id": "ar-vr-news", "name": "AR / VR / Metaverse", "slug": "news/ar-vr", "logo": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Meta_Platforms_Inc._logo.svg" }
+      ],
+      "phoneHot": [
+        { "id": "news-iphone-17-a", "name": "iPhone 17: Tất cả tin đồn", "slug": "/news/iphone-17-tin-doan", "badge": "HOT" },
+        { "id": "news-macbook-m5", "name": "MacBook M5: Hiệu năng thế nào?", "slug": "/news/macbook-m5-review", "badge": "HOT" },
+        { "id": "news-ai-phone", "name": "AI trên smartphone 2026", "slug": "/news/ai-smartphone-2026", "badge": "NEW" },
+        { "id": "news-rtx-5090", "name": "RTX 5090: King của GPU", "slug": "/news/rtx-5090", "badge": "NEW" },
+        { "id": "news-foldable", "name": "Điện thoại gập: Xu hướng 2026", "slug": "/news/foldable-phone-2026" },
+        { "id": "news-apple-intel", "name": "Apple tự chip: 3 năm nhìn lại", "slug": "/news/apple-silicon-3-years" },
+        { "id": "news-samsung-ga", "name": "Samsung Galaxy AI có gì mới?", "slug": "/news/samsung-galaxy-ai" },
+        { "id": "news-ev-2026", "name": "Xe điện giá rẻ nhất 2026", "slug": "/news/ev-budget-2026" }
+      ],
+      "priceRanges": [],
+      "trending": [
+        { "id": "tnt1", "query": "iPhone 17 ra mắt khi nào", "href": "/news/iphone-17", "trend": 456 },
+        { "id": "tnt2", "query": "RTX 5090 review", "href": "/news/rtx-5090", "trend": 389 },
+        { "id": "tnt3", "query": "AI thay thế việc làm IT", "href": "/news/ai-replace-it-jobs", "trend": 278 },
+        { "id": "tnt4", "query": "MacBook M5 vs M4", "href": "/news/macbook-m5-vs-m4", "trend": 234 },
+        { "id": "tnt5", "query": "Samsung Galaxy S26 Ultra", "href": "/news/galaxy-s26-ultra", "trend": 187 }
+      ],
+      "tablet": {
+        "brands": [
+          { "id": "tech-review", "name": "Tech Review", "slug": "news/review", "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Magnifying_glass_icon.svg" },
+          { "id": "vs-comparison", "name": "So sánh", "slug": "news/vs", "logo": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Comparison_icon.svg" },
+          { "id": "how-to", "name": "Hướng dẫn", "slug": "news/how-to", "logo": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Book_icon.svg" },
+          { "id": "tip-trick", "name": "Mẹo hay", "slug": "news/tips", "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d6/LightbulbIcon.svg" }
+        ],
+        "hotProducts": [
+          { "id": "news-ipad-2026", "name": "iPad 2026: Có gì mới?", "slug": "/news/ipad-2026", "badge": "HOT" },
+          { "id": "news-tablet-vs-laptop", "name": "Tablet vs Laptop: Nên chọn gì?", "slug": "/news/tablet-vs-laptop", "badge": "NEW" },
+          { "id": "news-drawing-tablet", "name": "Bảng vẽ điện tử cho designer", "slug": "/news/drawing-tablet" },
+          { "id": "news-samsung-tab", "name": "Galaxy Tab S10+: Đánh giá", "slug": "/news/galaxy-tab-s10" }
+        ]
+      }
+    }
+  }
+}
